@@ -235,7 +235,7 @@
 		<dict>
 			<key>cdhash</key>
 			<data>
-			OuFV1RfjQ8qr67grQj9FasBntG8=
+			4xaSYMKfPTuuuiFbj3EX4UARNTo=
 			</data>
 			<key>requirement</key>
 			<string>identifier "keepassxc-cli" and anchor apple generic and certificate 1[field.1.2.840.113635.100.6.2.6] /* exists */ and certificate leaf[field.1.2.840.113635.100.6.1.13] /* exists */ and certificate leaf[subject.OU] = "5KA3K776LM"</string>
@@ -244,7 +244,7 @@
 		<dict>
 			<key>cdhash</key>
 			<data>
-			OPyLlDTkaC+/t57Ka+NZe3j0DSU=
+			zNSrzORUIlWJ2FliRLQiGN5Fpao=
 			</data>
 			<key>requirement</key>
 			<string>identifier "keepassxc-proxy" and anchor apple generic and certificate 1[field.1.2.840.113635.100.6.2.6] /* exists */ and certificate leaf[field.1.2.840.113635.100.6.1.13] /* exists */ and certificate leaf[subject.OU] = "5KA3K776LM"</string>
@@ -253,79 +253,79 @@
 		<dict>
 			<key>cdhash</key>
 			<data>
-			dgel45XTe0RCoi/5r/RgN/cqisY=
+			kOR9pAP//M8L7JWl4xsYqfwulhQ=
 			</data>
 			<key>requirement</key>
-			<string>cdhash H"7607a5e395d37b4442a22ff9aff46037f72a8ac6"</string>
+			<string>cdhash H"90e47da403fffccf0bec95a5e31b18a9fc2e9614"</string>
 		</dict>
 		<key>PlugIns/designer/libqquickwidget.dylib</key>
 		<dict>
 			<key>cdhash</key>
 			<data>
-			Da4QPdSBRn6MoC8Vvk3Xi6h2wI4=
+			7bsX74VqlJyeTVKnF3D8EZxMRHM=
 			</data>
 			<key>requirement</key>
-			<string>cdhash H"0dae103dd481467e8ca02f15be4dd78ba876c08e"</string>
+			<string>cdhash H"edbb17ef856a949c9e4d52a71770fc119c4c4473"</string>
 		</dict>
 		<key>PlugIns/generic/libqtuiotouchplugin.dylib</key>
 		<dict>
 			<key>cdhash</key>
 			<data>
-			aCwYyg1Z/qZxtzRK03eiuVSCqBk=
+			9BrzvRrtf5FiNBVkjaG+NRRx/u4=
 			</data>
 			<key>requirement</key>
-			<string>cdhash H"682c18ca0d59fea671b7344ad377a2b95482a819"</string>
+			<string>cdhash H"f41af3bd1aed7f91623415648da1be351471feee"</string>
 		</dict>
 		<key>PlugIns/iconengines/libqsvgicon.dylib</key>
 		<dict>
 			<key>cdhash</key>
 			<data>
-			BvlF2OrQY5BIJ61antD2nxRfEGc=
+			UI6goIt1fvL9J0Ecgu3KsJuH4TE=
 			</data>
 			<key>requirement</key>
-			<string>cdhash H"06f945d8ead063904827ad5a9ed0f69f145f1067"</string>
+			<string>cdhash H"508ea0a08b757ef2fd27411c82edcab09b87e131"</string>
 		</dict>
 		<key>PlugIns/imageformats/libqgif.dylib</key>
 		<dict>
 			<key>cdhash</key>
 			<data>
-			ukgrFDHnzN9uv0RPKO7IINpzhYg=
+			lRVqHST8WqNBi7KbfZcBQqxWdIU=
 			</data>
 			<key>requirement</key>
-			<string>cdhash H"ba482b1431e7ccdf6ebf444f28eec820da738588"</string>
+			<string>cdhash H"95156a1d24fc5aa3418bb29b7d970142ac567485"</string>
 		</dict>
 		<key>PlugIns/imageformats/libqico.dylib</key>
 		<dict>
 			<key>cdhash</key>
 			<data>
-			hsNuD2YN54EIbG2f4ItdBqgGVn0=
+			K+vOtDBNQtfy3jtvk6A9cb2hoLE=
 			</data>
 			<key>requirement</key>
-			<string>cdhash H"86c36e0f660de781086c6d9fe08b5d06a806567d"</string>
+			<string>cdhash H"2bebceb4304d42d7f2de3b6f93a03d71bda1a0b1"</string>
 		</dict>
 		<key>PlugIns/imageformats/libqjpeg.dylib</key>
 		<dict>
 			<key>cdhash</key>
 			<data>
-			Ga1kB6UQWpW8z71cnxqjxhFxNsI=
+			a1mJixESzt30ynZMQz1w9pTu2TU=
 			</data>
 			<key>requirement</key>
-			<string>cdhash H"19ad6407a5105a95bccfbd5c9f1aa3c6117136c2"</string>
+			<string>cdhash H"6b59898b1112ceddf4ca764c433d70f694eed935"</string>
 		</dict>
 		<key>PlugIns/imageformats/libqsvg.dylib</key>
 		<dict>
 			<key>cdhash</key>
 			<data>
-			F4t7LxngW25L98h1b7AFhOzzYU0=
+			vdhOzID3+yR/nEhckaTZeY/oP+o=
 			</data>
 			<key>requirement</key>
-			<string>cdhash H"178b7b2f19e05b6e4bf7c8756fb00584ecf3614d"</string>
+			<string>cdhash H"bdd84ecc80f7fb247f9c485c91a4d9798fe83fea"</string>
 		</dict>
 		<key>PlugIns/libkeepassxc-autotype-cocoa.so</key>
 		<dict>
 			<key>cdhash</key>
 			<data>
-			9KMyA3j6+FE0dQVonPT2pndWqUk=
+			WlG79H30CRWNVvohswg9eF3KhtA=
 			</data>
 			<key>requirement</key>
 			<string>identifier "libkeepassxc-autotype-cocoa" and anchor apple generic and certificate 1[field.1.2.840.113635.100.6.2.6] /* exists */ and certificate leaf[field.1.2.840.113635.100.6.1.13] /* exists */ and certificate leaf[subject.OU] = "5KA3K776LM"</string>
@@ -334,181 +334,181 @@
 		<dict>
 			<key>cdhash</key>
 			<data>
-			fFDb/zvwBobPgBtOQaN+kW7dNMs=
+			EtYshaY1ju8RIfmITz9i4XFTS44=
 			</data>
 			<key>requirement</key>
-			<string>cdhash H"7c50dbff3bf00686cf801b4e41a37e916edd34cb"</string>
+			<string>cdhash H"12d62c85a6358eef1121f9884f3f62e171534b8e"</string>
 		</dict>
 		<key>PlugIns/platforms/libqminimal.dylib</key>
 		<dict>
 			<key>cdhash</key>
 			<data>
-			mhS/LLzeRM2IJliG0CD1bNK+dXM=
+			ia1zicQszw7gZTduSJ1/h04tNSw=
 			</data>
 			<key>requirement</key>
-			<string>cdhash H"9a14bf2cbcde44cd88265886d020f56cd2be7573"</string>
+			<string>cdhash H"89ad7389c42ccf0ee065376e489d7f874e2d352c"</string>
 		</dict>
 		<key>PlugIns/platforms/libqoffscreen.dylib</key>
 		<dict>
 			<key>cdhash</key>
 			<data>
-			66KL9QLMGN2socKygA59B5B2chA=
+			/WP4b0OWNu5Bpko7qsTAt/7nAdk=
 			</data>
 			<key>requirement</key>
-			<string>cdhash H"eba28bf502cc18ddaca1c2b2800e7d0790767210"</string>
+			<string>cdhash H"fd63f86f439636ee41a64a3baac4c0b7fee701d9"</string>
 		</dict>
 		<key>PlugIns/platformthemes/libqxdgdesktopportal.dylib</key>
 		<dict>
 			<key>cdhash</key>
 			<data>
-			lA86X6cwpmJzHRL3Xc6FLGaj8rg=
+			31jESkrYOdyUMGv2H6x8EsLPMOA=
 			</data>
 			<key>requirement</key>
-			<string>cdhash H"940f3a5fa730a662731d12f75dce852c66a3f2b8"</string>
+			<string>cdhash H"df58c44a4ad839dc94306bf61fac7c12c2cf30e0"</string>
 		</dict>
 		<key>PlugIns/printsupport/libcocoaprintersupport.dylib</key>
 		<dict>
 			<key>cdhash</key>
 			<data>
-			c7gl/OYb0P6GOf/Z+oVHw/6spXs=
+			E2JC50yBGjOZ4UKBJFB3HYHPMMk=
 			</data>
 			<key>requirement</key>
-			<string>cdhash H"73b825fce61bd0fe8639ffd9fa8547c3feaca57b"</string>
+			<string>cdhash H"136242e74c811a3399e142812450771d81cf30c9"</string>
 		</dict>
 		<key>PlugIns/qmltooling/libqmldbg_debugger.dylib</key>
 		<dict>
 			<key>cdhash</key>
 			<data>
-			WPG5zNGEFdKwqyIN7hjQIAyoX0I=
+			M5KBeXoCrP5WLriJjnWw5EF/NfE=
 			</data>
 			<key>requirement</key>
-			<string>cdhash H"58f1b9ccd18415d2b0ab220dee18d0200ca85f42"</string>
+			<string>cdhash H"339281797a02acfe562eb8898e75b0e4417f35f1"</string>
 		</dict>
 		<key>PlugIns/qmltooling/libqmldbg_inspector.dylib</key>
 		<dict>
 			<key>cdhash</key>
 			<data>
-			kThwTr9dzUf2OOeNtP1RhKIn1IY=
+			LYf3Medt2XATKXeQpBFbCN71gjE=
 			</data>
 			<key>requirement</key>
-			<string>cdhash H"9138704ebf5dcd47f638e78db4fd5184a227d486"</string>
+			<string>cdhash H"2d87f731e76dd97013297790a4115b08def58231"</string>
 		</dict>
 		<key>PlugIns/qmltooling/libqmldbg_local.dylib</key>
 		<dict>
 			<key>cdhash</key>
 			<data>
-			IsmR93Bwc0cS4R+apFjnbzjbt10=
+			njpUsChHiEwH3Xe84QzzbOLoxQ4=
 			</data>
 			<key>requirement</key>
-			<string>cdhash H"22c991f77070734712e11f9aa458e76f38dbb75d"</string>
+			<string>cdhash H"9e3a54b02847884c07dd77bce10cf36ce2e8c50e"</string>
 		</dict>
 		<key>PlugIns/qmltooling/libqmldbg_messages.dylib</key>
 		<dict>
 			<key>cdhash</key>
 			<data>
-			NmKtSyHgfUL50xi0cHn/h1lfOLY=
+			Ot+A7Ga98cM1a3xe8GsnJIIqHxg=
 			</data>
 			<key>requirement</key>
-			<string>cdhash H"3662ad4b21e07d42f9d318b47079ff87595f38b6"</string>
+			<string>cdhash H"3adf80ec66bdf1c3356b7c5ef06b2724822a1f18"</string>
 		</dict>
 		<key>PlugIns/qmltooling/libqmldbg_native.dylib</key>
 		<dict>
 			<key>cdhash</key>
 			<data>
-			bLcOBBUkTxzQ8kZ2yLpuO04axCc=
+			423NMnAkHtIWZFTmVhRER+EicQM=
 			</data>
 			<key>requirement</key>
-			<string>cdhash H"6cb70e0415244f1cd0f24676c8ba6e3b4e1ac427"</string>
+			<string>cdhash H"e36dcd3270241ed2166454e656144447e1227103"</string>
 		</dict>
 		<key>PlugIns/qmltooling/libqmldbg_nativedebugger.dylib</key>
 		<dict>
 			<key>cdhash</key>
 			<data>
-			cYq1XpM50fKQtWZxmzYjvbEsojg=
+			JFwQ8j7bEckvi324QcAbg3E+2ZE=
 			</data>
 			<key>requirement</key>
-			<string>cdhash H"718ab55e9339d1f290b566719b3623bdb12ca238"</string>
+			<string>cdhash H"245c10f23edb11c92f8b7db841c01b83713ed991"</string>
 		</dict>
 		<key>PlugIns/qmltooling/libqmldbg_preview.dylib</key>
 		<dict>
 			<key>cdhash</key>
 			<data>
-			W0ZgfypXQPqPeWwoFawfeSPI504=
+			KV1ZtOJ/AMbC14fOXX/Mj078tDI=
 			</data>
 			<key>requirement</key>
-			<string>cdhash H"5b46607f2a5740fa8f796c2815ac1f7923c8e74e"</string>
+			<string>cdhash H"295d59b4e27f00c6c2d787ce5d7fcc8f4efcb432"</string>
 		</dict>
 		<key>PlugIns/qmltooling/libqmldbg_profiler.dylib</key>
 		<dict>
 			<key>cdhash</key>
 			<data>
-			tx3B+N43Yb4/0RwcKHzCNcUHKV8=
+			uW40vN/CG1VEne8Fphd4jHqeEco=
 			</data>
 			<key>requirement</key>
-			<string>cdhash H"b71dc1f8de3761be3fd11c1c287cc235c507295f"</string>
+			<string>cdhash H"b96e34bcdfc21b55449def05a617788c7a9e11ca"</string>
 		</dict>
 		<key>PlugIns/qmltooling/libqmldbg_quickprofiler.dylib</key>
 		<dict>
 			<key>cdhash</key>
 			<data>
-			4FONRn89XvY+tEAp/vClWPhFjSQ=
+			zIJlhDYjimur3G2Y9OSQ6fjGin0=
 			</data>
 			<key>requirement</key>
-			<string>cdhash H"e0538d467f3d5ef63eb44029fef0a558f8458d24"</string>
+			<string>cdhash H"cc82658436238a6babdc6d98f4e490e9f8c68a7d"</string>
 		</dict>
 		<key>PlugIns/qmltooling/libqmldbg_server.dylib</key>
 		<dict>
 			<key>cdhash</key>
 			<data>
-			587Ab0cUz9rU1TicQCb4LZPOLpw=
+			6VIG+jy5/xyVFBex5JAc+SPkAXg=
 			</data>
 			<key>requirement</key>
-			<string>cdhash H"e7cec06f4714cfdad4d5389c4026f82d93ce2e9c"</string>
+			<string>cdhash H"e95206fa3cb9ff1c951417b1e4901cf923e40178"</string>
 		</dict>
 		<key>PlugIns/qmltooling/libqmldbg_tcp.dylib</key>
 		<dict>
 			<key>cdhash</key>
 			<data>
-			m+fhqzG5Wil5ycMTfS52pSoKbXQ=
+			dOkoH4vn90ZNXjCHDq8at5o4Vbg=
 			</data>
 			<key>requirement</key>
-			<string>cdhash H"9be7e1ab31b95a2979c9c3137d2e76a52a0a6d74"</string>
+			<string>cdhash H"74e9281f8be7f7464d5e30870eaf1ab79a3855b8"</string>
 		</dict>
 		<key>PlugIns/sqldrivers/libqsqlite.dylib</key>
 		<dict>
 			<key>cdhash</key>
 			<data>
-			Jtl4Wl4ymXYZAu9mv2wDGDJ1TOc=
+			xsHobwzj0g1ZWY8GQKICYpC4BZI=
 			</data>
 			<key>requirement</key>
-			<string>cdhash H"26d9785a5e3299761902ef66bf6c031832754ce7"</string>
+			<string>cdhash H"c6c1e86f0ce3d20d59598f0640a2026290b80592"</string>
 		</dict>
 		<key>PlugIns/sqldrivers/libqsqlmysql.dylib</key>
 		<dict>
 			<key>cdhash</key>
 			<data>
-			sbrNkAElOF81X1F9TSAG1bQSpy4=
+			cFBFOWXOBbhWtk2xkou/UZzaAE0=
 			</data>
 			<key>requirement</key>
-			<string>cdhash H"b1bacd900125385f355f517d4d2006d5b412a72e"</string>
+			<string>cdhash H"7050453965ce05b856b64db1928bbf519cda004d"</string>
 		</dict>
 		<key>PlugIns/sqldrivers/libqsqlpsql.dylib</key>
 		<dict>
 			<key>cdhash</key>
 			<data>
-			DfvK7H7QChHM/X+9MfbVaB4fzII=
+			zBJxLkOueXnKvp3MUW3a83KLE70=
 			</data>
 			<key>requirement</key>
-			<string>cdhash H"0dfbcaec7ed00a11ccfd7fbd31f6d5681e1fcc82"</string>
+			<string>cdhash H"cc12712e43ae7979cabe9dcc516ddaf3728b13bd"</string>
 		</dict>
 		<key>PlugIns/styles/libqmacstyle.dylib</key>
 		<dict>
 			<key>cdhash</key>
 			<data>
-			R3+nYEqpxFWIObZC7dVdDQ/7C0o=
+			sgn9Cf0uKOmUXLOqIlQM2YNaKws=
 			</data>
 			<key>requirement</key>
-			<string>cdhash H"477fa7604aa9c4558839b642edd55d0d0ffb0b4a"</string>
+			<string>cdhash H"b209fd09fd2e28e9945cb3aa22540cd9835a2b0b"</string>
 		</dict>
 		<key>Resources/Assets.car</key>
 		<dict>
