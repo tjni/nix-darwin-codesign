@@ -17,6 +17,13 @@ sig_root=$repo_root/signatures/keepassxc
 : "${KEEPASSXC_INSTALLED_PATH:=$HOME/Applications/KeePassXC.app}"
 : "${KEEPASSXC_SIG_DIR:=$sig_root}"
 
+# This signer certificate was issued by Apple's original Developer ID
+# intermediate. It is not present on every macOS installation, and codesign
+# omits a usable certificate chain when it cannot resolve the issuer while
+# signing. Fetch the public intermediate from Apple and pin its fingerprint.
+developer_id_ca_url=https://www.apple.com/certificateauthority/DeveloperIDCA.cer
+developer_id_ca_sha256=7afc9d01a62f03a2de9637936d4afe68090d2de18d03f29c88cfb0b1ba63587f
+
 # Developer ID Direct provisioning profile. Required for Touch ID
 # Quick Unlock; a committed profile under $sig_root is the default.
 # No env override for the signer identity itself — entitlements.nix
@@ -100,17 +107,21 @@ fi
 
 # --- temp keychain -------------------------------------------------------
 p12=$(mktemp -t keepassxc-p12.XXXXXXXX)
+developer_id_ca=$(mktemp -t keepassxc-developer-id-ca.XXXXXXXX)
 kc=$(mktemp -u -t keepassxc-kc.XXXXXXXX).keychain-db
 kc_pw=$(openssl rand -base64 24)
-# Capture the current user search list so we can restore it on exit.
-read -r -d '' -a prior_keychains < <(
+# Capture the current user search list so we can restore it on exit. Ignore
+# stale paths left behind by interrupted signing ceremonies.
+mapfile -t prior_keychains < <(
     /usr/bin/security list-keychains -d user \
-        | tr -d '"' \
-        | tr -d ' '
-) || true
+        | sed -E 's/^[[:space:]]*"//; s/"[[:space:]]*$//' \
+        | while IFS= read -r keychain; do
+            [[ -e "$keychain" ]] && printf '%s\n' "$keychain"
+        done
+)
 
 cleanup() {
-    rm -f "$p12"
+    rm -f "$p12" "$developer_id_ca"
     /usr/bin/security list-keychains -d user -s "${prior_keychains[@]}" >/dev/null 2>&1 || true
     /usr/bin/security delete-keychain "$kc" >/dev/null 2>&1 || true
     rm -rf "$staging"
@@ -121,6 +132,15 @@ trap cleanup EXIT
 /usr/bin/security create-keychain -p "$kc_pw" "$kc" >/dev/null
 /usr/bin/security unlock-keychain -p "$kc_pw" "$kc"
 /usr/bin/security list-keychains -d user -s "$kc" "${prior_keychains[@]}" >/dev/null
+/usr/bin/curl --fail --location --silent --show-error \
+    "$developer_id_ca_url" --output "$developer_id_ca"
+actual_developer_id_ca_sha256=$(/usr/bin/shasum -a 256 "$developer_id_ca" | awk '{print $1}')
+if [[ "$actual_developer_id_ca_sha256" != "$developer_id_ca_sha256" ]]; then
+    echo "error: Apple Developer ID intermediate fingerprint mismatch" >&2
+    exit 1
+fi
+/usr/bin/security import "$developer_id_ca" -f x509 -k "$kc" \
+    -T /usr/bin/codesign >/dev/null
 /usr/bin/security import "$p12" -f pkcs12 -k "$kc" \
     -P "$(cat "$KEEPASSXC_P12_PASSWORD_FILE")" \
     -T /usr/bin/codesign >/dev/null
