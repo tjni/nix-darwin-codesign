@@ -15,13 +15,13 @@
 {
   lib,
   keepassxc,
-  libsForQt5,
+  qt6,
   lndir,
   bundleIdentifier ? null,
 }:
 
 let
-  inherit (libsForQt5) qtbase qtsvg qtdeclarative qttools;
+  inherit (qt6) qtbase qtsvg qtdeclarative qttools;
 
   overrides = old: {
     # `preFixup = ""` suppresses upstream's explicit wrapQtApp call
@@ -34,10 +34,14 @@ let
     postInstall = (old.postInstall or "") + ''
       bundle=$out/Applications/KeePassXC.app
       mkdir -p "$bundle/Contents/PlugIns"
-      lndir -silent ${qtbase.bin}/${qtbase.qtPluginPrefix} "$bundle/Contents/PlugIns"
-      lndir -silent ${qtsvg.bin}/${qtbase.qtPluginPrefix} "$bundle/Contents/PlugIns"
-      lndir -silent ${qtdeclarative.bin}/${qtbase.qtPluginPrefix} "$bundle/Contents/PlugIns"
-      lndir -silent ${qttools.bin}/${qtbase.qtPluginPrefix} "$bundle/Contents/PlugIns"
+      lndir -silent ${qtbase}/${qtbase.qtPluginPrefix} "$bundle/Contents/PlugIns"
+      lndir -silent ${qtsvg}/${qtbase.qtPluginPrefix} "$bundle/Contents/PlugIns"
+      lndir -silent ${qtdeclarative}/${qtbase.qtPluginPrefix} "$bundle/Contents/PlugIns"
+      lndir -silent ${qttools}/${qtbase.qtPluginPrefix} "$bundle/Contents/PlugIns"
+
+      # Qt 6 also ships static archives, object files and qmake metadata
+      # in PlugIns. macOS expects only loadable code in this directory.
+      find "$bundle/Contents/PlugIns" -type l ! -name '*.dylib' -delete
 
       cat > "$bundle/Contents/Resources/qt.conf" <<'EOF'
       [Paths]

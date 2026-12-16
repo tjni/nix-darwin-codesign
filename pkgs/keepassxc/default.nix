@@ -9,7 +9,7 @@
   callPackage,
   codesign-splice,
   keepassxc,
-  libsForQt5,
+  qt6,
   lndir,
 }:
 
@@ -22,6 +22,7 @@ let
   identity = "Developer ID Application: ${signer.name} (${signer.teamId})";
 
   signaturesDir = ../../signatures/keepassxc;
+  manifest = builtins.fromJSON (builtins.readFile (signaturesDir + "/manifest.json"));
   provisioningProfile = signaturesDir + "/developer-id.provisionprofile";
 
   entitlements = callPackage ../../lib/entitlements.nix {
@@ -29,7 +30,7 @@ let
   };
 
   unsignedDrv = callPackage ./unsigned.nix {
-    inherit keepassxc libsForQt5 lndir bundleIdentifier;
+    inherit keepassxc qt6 lndir bundleIdentifier;
   };
 
   codesign = import ../../lib/codesign.nix {
@@ -46,5 +47,17 @@ let
     unsignedDrv;
 in
 signedDrv.overrideAttrs (old: {
+  # Keep the unsigned derivation available to sign.sh during upgrades.
+  preInstall = lib.optionalString (manifest.unsigned_drv_output != unsignedDrv.outPath) ''
+    echo "KeePassXC signatures do not match this build. Run pkgs/keepassxc/sign.sh to refresh them." >&2
+    exit 1
+  '';
+  # The recursive copy dereferences bin/ too. Point the commands back
+  # at the signed helpers instead of leaving unsigned copies on PATH.
+  postInstall = ''
+    for helper in keepassxc-cli keepassxc-proxy; do
+      ln -sfn "../Applications/KeePassXC.app/Contents/MacOS/$helper" "$out/bin/$helper"
+    done
+  '';
   passthru = (old.passthru or { }) // { inherit entitlements; };
 })

@@ -14,7 +14,7 @@ sig_root=$repo_root/signatures/keepassxc
 # --- knobs (overridable via env) -----------------------------------------
 : "${KEEPASSXC_P12_FILE:=$HOME/.config/sops-nix/secrets/apple/developer-id-p12-base64}"
 : "${KEEPASSXC_P12_PASSWORD_FILE:=$HOME/.config/sops-nix/secrets/apple/developer-id-p12-password}"
-: "${KEEPASSXC_INSTALLED_PATH:=$HOME/Applications/KeePassXC.app}"
+: "${KEEPASSXC_INSTALLED_PATH:=$HOME/Applications/Home Manager Apps/KeePassXC.app}"
 : "${KEEPASSXC_SIG_DIR:=$sig_root}"
 
 # This signer certificate was issued by Apple's original Developer ID
@@ -58,13 +58,14 @@ echo "=> signer identity: $identity"
 
 # --- build prerequisites --------------------------------------------------
 echo "=> building unsigned KeePassXC + codesign-splice + entitlements..."
-mapfile -t build_outs < <(
+build_output=$(
     nix build --no-link --print-out-paths \
         "$repo_root#keepassxc.passthru.unsigned" \
         "$repo_root#codesign-splice" \
         "$repo_root#keepassxc-entitlements-runtime" \
         "$repo_root#keepassxc-entitlements-bundle-executable"
 ) || { echo "error: failed to build prerequisites" >&2; exit 1; }
+mapfile -t build_outs <<< "$build_output"
 unsigned=${build_outs[0]}
 splicer=${build_outs[1]}/bin/codesign-splice
 runtime_ent_file=${build_outs[2]}
@@ -163,7 +164,7 @@ sign_opts=(
     --keychain "$kc"
 )
 
-# Helpers (plugin + proxy + cli) get runtime-only entitlements;
+# Helpers (proxy + cli) get runtime-only entitlements;
 # profile-gated entitlements on helper Mach-Os would trip AMFI
 # SIGKILL since the profile only authorizes them for
 # CFBundleExecutable. The main exe picks up profile-gated
@@ -171,11 +172,9 @@ sign_opts=(
 # Qt plugins under PlugIns/ arrive ad-hoc signed by nixpkgs and
 # are not re-signed.
 
-echo "=> signing keepassxc plugin (libkeepassxc-autotype-cocoa.so)..."
-/usr/bin/codesign "${sign_opts[@]}" --entitlements "$runtime_ent_file" \
-    "$bundle/Contents/PlugIns/libkeepassxc-autotype-cocoa.so"
-
-for rel in Contents/MacOS/keepassxc-proxy Contents/MacOS/keepassxc-cli; do
+# KeePassXC 2.8 builds Auto-Type into the main executable.
+helpers=(Contents/MacOS/keepassxc-proxy Contents/MacOS/keepassxc-cli)
+for rel in "${helpers[@]}"; do
     echo "=> signing $rel with runtime-only entitlements..."
     /usr/bin/codesign "${sign_opts[@]}" --entitlements "$runtime_ent_file" "$bundle/$rel"
 done
@@ -201,21 +200,7 @@ echo "=> extracting signatures to $KEEPASSXC_SIG_DIR"
 rm -rf "$KEEPASSXC_SIG_DIR/Contents" "$KEEPASSXC_SIG_DIR/manifest.json"
 mkdir -p "$KEEPASSXC_SIG_DIR"
 
-# Plugin symlinks under PlugIns/ point into ad-hoc-signed nix-store
-# outputs — skip those and extract only the real .so files we signed.
-macho_list=(
-    Contents/MacOS/KeePassXC
-    Contents/MacOS/keepassxc-cli
-    Contents/MacOS/keepassxc-proxy
-)
-
-shopt -s nullglob
-for so in "$bundle"/Contents/PlugIns/*.so; do
-    [[ -f "$so" && ! -L "$so" ]] || continue
-    macho_list+=( "${so#"$bundle"/}" )
-done
-
-for rel in "${macho_list[@]}"; do
+for rel in Contents/MacOS/KeePassXC "${helpers[@]}"; do
     sig_out=$KEEPASSXC_SIG_DIR/$rel.sig
     mkdir -p "$(dirname "$sig_out")"
     echo "   extract: $rel"
@@ -243,5 +228,5 @@ cat > "$KEEPASSXC_SIG_DIR/manifest.json" <<EOF
 EOF
 
 echo ""
-echo "done. signatures committed to $KEEPASSXC_SIG_DIR"
+echo "done. signatures written to $KEEPASSXC_SIG_DIR"
 echo "$(find "$KEEPASSXC_SIG_DIR" -type f | wc -l | tr -d ' ') files written."

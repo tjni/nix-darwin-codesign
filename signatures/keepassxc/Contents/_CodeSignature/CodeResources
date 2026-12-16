@@ -10,15 +10,15 @@
 		</data>
 		<key>Resources/docs/KeePassXC_GettingStarted.html</key>
 		<data>
-		WJmi/uhGJOl/zXzAhjrE2YiEVT8=
+		Rklax3T50Vsu8QuhXzYQXhDLDEE=
 		</data>
 		<key>Resources/docs/KeePassXC_KeyboardShortcuts.html</key>
 		<data>
-		vrBOAGlKlrUA0Qqg7qOSLbJDnnY=
+		qwSS+JYYKEuO0mx/CH5E6az2+Bc=
 		</data>
 		<key>Resources/docs/KeePassXC_UserGuide.html</key>
 		<data>
-		AxJ3BbSkyz11i38dAInkF87BIDc=
+		VH7/MeEy/k+yQQicStExMLcUM9E=
 		</data>
 		<key>Resources/icons/application/256x256/apps/keepassxc.png</key>
 		<data>
@@ -30,11 +30,11 @@
 		</data>
 		<key>Resources/man/man1/keepassxc-cli.1</key>
 		<data>
-		lY6jTeSBCsxYu/ekS7/QRR0+Ltg=
+		7WXOPGX5S2E9M1RS19vjCBMkd6M=
 		</data>
 		<key>Resources/man/man1/keepassxc.1</key>
 		<data>
-		01qhovp91Xt1KZkgkj+TUBaMrB4=
+		b8psafuP3s+neaOwFBf+/xw+lNs=
 		</data>
 		<key>Resources/qt.conf</key>
 		<data>
@@ -42,187 +42,195 @@
 		</data>
 		<key>Resources/translations/keepassxc_ar.qm</key>
 		<data>
-		9RX+b1N0qfd8ynnFNhr56jyQYo4=
+		4kycXGM+86g33dv1BarJpencSVw=
 		</data>
 		<key>Resources/translations/keepassxc_be.qm</key>
 		<data>
-		+is9Q0batI2yDs3gppvNzKN3//Y=
+		niNAnMya6KUNUilSOfA6CpQwI1g=
 		</data>
 		<key>Resources/translations/keepassxc_bg.qm</key>
 		<data>
-		+7Ex8v4llZa+N2TgKDk+TnzThfI=
+		UmjeEs3oQuCE0FganH7sSqJurnk=
 		</data>
 		<key>Resources/translations/keepassxc_ca.qm</key>
 		<data>
-		S1dlP2ipePYS8kH/CckbiICtKrg=
+		ZLxmykxj188Sx9iuWBCOeKfMNZY=
 		</data>
 		<key>Resources/translations/keepassxc_cs.qm</key>
 		<data>
-		5zaYflVH8kWU716ZwyBdObrfxKg=
+		XWjgJn4yTH8t9S3H8F2KySNkapA=
 		</data>
 		<key>Resources/translations/keepassxc_da.qm</key>
 		<data>
-		8WXU5xgePG3x6ddAg56CgLE0kUQ=
+		NBn4enU+pZELBxqouacBmaSgLF8=
 		</data>
 		<key>Resources/translations/keepassxc_de.qm</key>
 		<data>
-		slT/9ikeszRi8Rsp2nNsAXrhO/I=
+		KjKFa1tCr+hxaBViMzRXPPXV4WQ=
 		</data>
 		<key>Resources/translations/keepassxc_el.qm</key>
 		<data>
-		ciUlKyMBuGE5RSIHqpSEgzN7Vkw=
+		rmQKLoegQrNsZ1QcN1KEnjUdMmA=
 		</data>
 		<key>Resources/translations/keepassxc_en.qm</key>
 		<data>
-		+a7aLBjaVe0VZ4vk75ny3CutOg8=
+		vAjXmrh8lmX6Mu9CWFISNxr2oL0=
 		</data>
 		<key>Resources/translations/keepassxc_en_GB.qm</key>
 		<data>
-		IsJ1X/0wEaUKd5cM+OsHLWPJEBQ=
+		KrYYHti371D6E2oXy3WyO7GzMYQ=
 		</data>
 		<key>Resources/translations/keepassxc_en_US.qm</key>
 		<data>
-		+a7aLBjaVe0VZ4vk75ny3CutOg8=
+		vAjXmrh8lmX6Mu9CWFISNxr2oL0=
 		</data>
 		<key>Resources/translations/keepassxc_es.qm</key>
 		<data>
-		UmQAAZeIRtjfROI8LebstLfc5M8=
+		MEQ9o3W+CAX/n2G5Vpl3Dm3g2eM=
 		</data>
 		<key>Resources/translations/keepassxc_et.qm</key>
 		<data>
-		8ENEAlOrqGMjQtd8I4XQZBBCDOE=
+		G45JVVJPWLJFMQFfoOr16r8RbVk=
 		</data>
 		<key>Resources/translations/keepassxc_fi.qm</key>
 		<data>
-		N3ECW2UbibJ9kB3VwqR0HaL2I3E=
+		brljzqzk559KC/MhZOuEbwNO6wc=
 		</data>
 		<key>Resources/translations/keepassxc_fil.qm</key>
 		<data>
-		RYViTG6aLlvX4KFo4xLGmaSsHio=
+		KOm1/IhSCUwxpoD1hkfl4MfWY4M=
 		</data>
 		<key>Resources/translations/keepassxc_fr.qm</key>
 		<data>
-		jZ/s4er8L0WT/9ohfDMF5nqSz7o=
+		KYeJJ+O89swhkh6Gjgw0T3fkNaU=
 		</data>
 		<key>Resources/translations/keepassxc_fr_CA.qm</key>
 		<data>
-		Lt9EpXDqWh7A342kOX3mpVk9vBc=
+		xT80B/am+ONG1jppFXVAMoQD67I=
+		</data>
+		<key>Resources/translations/keepassxc_gl.qm</key>
+		<data>
+		uH4sOieNmxwLYE+sy2wKXbz18VY=
 		</data>
 		<key>Resources/translations/keepassxc_he.qm</key>
 		<data>
-		yU3UBeAikrvGlAr1V9x+4YJoJDM=
+		O1pmeBl+yiTzf2oF63xcerepdwo=
 		</data>
 		<key>Resources/translations/keepassxc_hr.qm</key>
 		<data>
-		qrfnkU3lg3imoWqnZCmQzNIhIxU=
+		jKJi+KBN5fE/qThAbHQYeg/uBHY=
 		</data>
 		<key>Resources/translations/keepassxc_hu.qm</key>
 		<data>
-		Dr9DJpBxI9h0h7+1+JMkwwDz1KA=
+		OVtFO23jF9+0UWsd+x+jZmIlOsw=
 		</data>
 		<key>Resources/translations/keepassxc_id.qm</key>
 		<data>
-		z6oGAov3YEMz4xCW5TAcqLK6GUA=
+		yJ1kt+4lqRBRnIXCyPiS91njefo=
 		</data>
 		<key>Resources/translations/keepassxc_it.qm</key>
 		<data>
-		XY68mJpPKDxFEVpmSC//vpfbhh0=
+		908xNchFlqAQDPU/tUzhobDawD4=
 		</data>
 		<key>Resources/translations/keepassxc_ja.qm</key>
 		<data>
-		Gc2O2UFFdg5PYDFgHWgMCQfLel8=
+		l1AMlTUQ4E68pf4J5b+uxjtWUy0=
+		</data>
+		<key>Resources/translations/keepassxc_kab.qm</key>
+		<data>
+		IowIOHecwV4n8Id4Oz8sJyPUlrM=
 		</data>
 		<key>Resources/translations/keepassxc_km.qm</key>
 		<data>
-		M9HlxIX17LjlNTU6iGV79ZBrxvc=
+		WQxFNbEUYYe8lAybkYNSdGTLZwA=
 		</data>
 		<key>Resources/translations/keepassxc_ko.qm</key>
 		<data>
-		493gfoShcCEF6JBCSgALJxHbKbk=
+		YAHl/+Kwid22mlqyKbVX8K5xs2M=
 		</data>
 		<key>Resources/translations/keepassxc_lt.qm</key>
 		<data>
-		RKKBWCbBmVMV7nIESHRixfz5UXs=
+		qpBZdcFcX82ZKEwpYAeWbT9DOj8=
 		</data>
 		<key>Resources/translations/keepassxc_my.qm</key>
 		<data>
-		qxXTsGV7qF6IWrvxkFjJxBB3oJ4=
+		iwBuWU/1GVG04sGeBM/pL7jOu3E=
 		</data>
 		<key>Resources/translations/keepassxc_nb.qm</key>
 		<data>
-		z1eVwC4V9hnMMCf4tA7Sw9lA+9g=
+		s/X6KCTM1qJsVGXwT3N6PdKscHQ=
 		</data>
 		<key>Resources/translations/keepassxc_nl.qm</key>
 		<data>
-		trUbXHDChsLd8CnFMJgX5pvBGAA=
+		uhzZr3IirSCErNOmRwHCZu9y0ds=
 		</data>
 		<key>Resources/translations/keepassxc_pl.qm</key>
 		<data>
-		z/hE20JLVYkqgj+R44d34lhrpeQ=
+		rDjrLw+g9M+V1JZwr7AE6vV1l5w=
 		</data>
 		<key>Resources/translations/keepassxc_pt_BR.qm</key>
 		<data>
-		sh/K9d+6OLUluHa0vOvI8Zr/BGc=
+		NnL3osDu6jM4IuzT2MeaOJtSMIE=
 		</data>
 		<key>Resources/translations/keepassxc_pt_PT.qm</key>
 		<data>
-		O6C39HBrjwNqWuc86HjWJSmaf9g=
+		k3yrjJd+15DHdOPUqynVR0rk+o0=
 		</data>
 		<key>Resources/translations/keepassxc_ro.qm</key>
 		<data>
-		P/UvTHQt82EnZhbgAnkm85kHGNw=
+		Bw/cyCSvisf1H3HMvMTxGJ9X4IM=
 		</data>
 		<key>Resources/translations/keepassxc_ru.qm</key>
 		<data>
-		kwiEJIOr0UxWJmQ8FHuUL7x/3B4=
+		r0haDA1KHevKqJ/odutmXMQ6Wt0=
 		</data>
 		<key>Resources/translations/keepassxc_si.qm</key>
 		<data>
-		3GG2S5NzmE+B1kTT80TuCRzT84w=
+		Yrfk/CjcA80UnsaywjD7sF5bowU=
 		</data>
 		<key>Resources/translations/keepassxc_sk.qm</key>
 		<data>
-		AlNAmZDInHp3pWqL1skrMyEjXk0=
+		YMXorxBRGnY51JEXAeGyrMLIqbw=
 		</data>
 		<key>Resources/translations/keepassxc_sl.qm</key>
 		<data>
-		owkw6jNuM9yHaPTq+YBbScpgIss=
+		x2auT/oe9RxSChWnk78wMWGMPPg=
 		</data>
 		<key>Resources/translations/keepassxc_sq.qm</key>
 		<data>
-		IDsu/y6W47kG/dFD/fldZILt4ZY=
+		ELr9B3rU3Gqj4jW6fZFOdIwFQnk=
 		</data>
 		<key>Resources/translations/keepassxc_sr.qm</key>
 		<data>
-		9hV8zPEUE2h2+pAakJdr6vCiSwE=
+		qgNUAtXYhT3JprseM/GgV1LME4A=
 		</data>
 		<key>Resources/translations/keepassxc_sv.qm</key>
 		<data>
-		vgVBH2PmRvSFcb4j4druEujK6fA=
+		oaKml+8eLtOfZeE2ND6Cw3kCdX4=
 		</data>
 		<key>Resources/translations/keepassxc_th.qm</key>
 		<data>
-		MCdFExdyWhBp6Vbo1yQhwwBQJ+o=
+		6mVh3ORCTqj1chbAwgkwIbxsBjw=
 		</data>
 		<key>Resources/translations/keepassxc_tr.qm</key>
 		<data>
-		FCjymcGiYntEYvKYs8mcOFfFbMs=
+		mjp3khU8EudIMteWWODxSmF/mhY=
 		</data>
 		<key>Resources/translations/keepassxc_uk.qm</key>
 		<data>
-		ebniOyaSDesKZxg7/uKQ9jAz8PA=
+		GMOY8JWbieDJxzFQQBrTLqQXxHA=
 		</data>
 		<key>Resources/translations/keepassxc_vi.qm</key>
 		<data>
-		zxFvjPwFaO2oRjbNk5axgpijZt4=
+		5hSThnHR46ABzU9HJwhajnMAO7Q=
 		</data>
 		<key>Resources/translations/keepassxc_zh_CN.qm</key>
 		<data>
-		VdnooRxojTWJLR1fTfCfAXPw2ks=
+		4ftpSSRuphWQ/C/qukcvEFLsUdY=
 		</data>
 		<key>Resources/translations/keepassxc_zh_TW.qm</key>
 		<data>
-		zO1tqP9dBDN8LIck2VYC7AuNaEw=
+		P8mK4r+EG5a7wA5NZGX9Ujyon7o=
 		</data>
 		<key>Resources/wordlists/eff_large.wordlist</key>
 		<data>
@@ -235,7 +243,7 @@
 		<dict>
 			<key>cdhash</key>
 			<data>
-			4xaSYMKfPTuuuiFbj3EX4UARNTo=
+			3MVtYdgFXGWU9oZY2FPN+f0O0kY=
 			</data>
 			<key>requirement</key>
 			<string>identifier "keepassxc-cli" and anchor apple generic and certificate 1[field.1.2.840.113635.100.6.2.6] /* exists */ and certificate leaf[field.1.2.840.113635.100.6.1.13] /* exists */ and certificate leaf[subject.OU] = "5KA3K776LM"</string>
@@ -244,271 +252,325 @@
 		<dict>
 			<key>cdhash</key>
 			<data>
-			zNSrzORUIlWJ2FliRLQiGN5Fpao=
+			5tcw8M7qdB+nuAutmsttLkj6thc=
 			</data>
 			<key>requirement</key>
 			<string>identifier "keepassxc-proxy" and anchor apple generic and certificate 1[field.1.2.840.113635.100.6.2.6] /* exists */ and certificate leaf[field.1.2.840.113635.100.6.1.13] /* exists */ and certificate leaf[subject.OU] = "5KA3K776LM"</string>
-		</dict>
-		<key>PlugIns/bearer/libqgenericbearer.dylib</key>
-		<dict>
-			<key>cdhash</key>
-			<data>
-			kOR9pAP//M8L7JWl4xsYqfwulhQ=
-			</data>
-			<key>requirement</key>
-			<string>cdhash H"90e47da403fffccf0bec95a5e31b18a9fc2e9614"</string>
 		</dict>
 		<key>PlugIns/designer/libqquickwidget.dylib</key>
 		<dict>
 			<key>cdhash</key>
 			<data>
-			7bsX74VqlJyeTVKnF3D8EZxMRHM=
+			fs04vKCg7lxxQ0TFw/llbD3T9is=
 			</data>
 			<key>requirement</key>
-			<string>cdhash H"edbb17ef856a949c9e4d52a71770fc119c4c4473"</string>
+			<string>cdhash H"7ecd38bca0a0ee5c714344c5c3f9656c3dd3f62b"</string>
 		</dict>
 		<key>PlugIns/generic/libqtuiotouchplugin.dylib</key>
 		<dict>
 			<key>cdhash</key>
 			<data>
-			9BrzvRrtf5FiNBVkjaG+NRRx/u4=
+			aZFf3SVPSU83aeZ6G2uIGimVKUk=
 			</data>
 			<key>requirement</key>
-			<string>cdhash H"f41af3bd1aed7f91623415648da1be351471feee"</string>
+			<string>cdhash H"69915fdd254f494f3769e67a1b6b881a29952949"</string>
+		</dict>
+		<key>PlugIns/help/libhelpplugin.dylib</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			t3gUghs9CWGlmdTes1VmdC1zs2c=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"b77814821b3d0961a599d4deb35566742d73b367"</string>
 		</dict>
 		<key>PlugIns/iconengines/libqsvgicon.dylib</key>
 		<dict>
 			<key>cdhash</key>
 			<data>
-			UI6goIt1fvL9J0Ecgu3KsJuH4TE=
+			0ojyKjD0BT5Eo/mCZYzSaNbl0rs=
 			</data>
 			<key>requirement</key>
-			<string>cdhash H"508ea0a08b757ef2fd27411c82edcab09b87e131"</string>
+			<string>cdhash H"d288f22a30f4053e44a3f982658cd268d6e5d2bb"</string>
 		</dict>
 		<key>PlugIns/imageformats/libqgif.dylib</key>
 		<dict>
 			<key>cdhash</key>
 			<data>
-			lRVqHST8WqNBi7KbfZcBQqxWdIU=
+			IdtV5B2fqNlpFFyze01XYesADYw=
 			</data>
 			<key>requirement</key>
-			<string>cdhash H"95156a1d24fc5aa3418bb29b7d970142ac567485"</string>
+			<string>cdhash H"21db55e41d9fa8d969145cb37b4d5761eb000d8c"</string>
 		</dict>
 		<key>PlugIns/imageformats/libqico.dylib</key>
 		<dict>
 			<key>cdhash</key>
 			<data>
-			K+vOtDBNQtfy3jtvk6A9cb2hoLE=
+			5Mph1eqoGHEf1Y6mh+R9YeuZhG0=
 			</data>
 			<key>requirement</key>
-			<string>cdhash H"2bebceb4304d42d7f2de3b6f93a03d71bda1a0b1"</string>
+			<string>cdhash H"e4ca61d5eaa818711fd58ea687e47d61eb99846d"</string>
 		</dict>
 		<key>PlugIns/imageformats/libqjpeg.dylib</key>
 		<dict>
 			<key>cdhash</key>
 			<data>
-			a1mJixESzt30ynZMQz1w9pTu2TU=
+			5sBLYM7B6WUVGKozNiNzZiAYZqQ=
 			</data>
 			<key>requirement</key>
-			<string>cdhash H"6b59898b1112ceddf4ca764c433d70f694eed935"</string>
+			<string>cdhash H"e6c04b60cec1e9651518aa3336237366201866a4"</string>
 		</dict>
 		<key>PlugIns/imageformats/libqsvg.dylib</key>
 		<dict>
 			<key>cdhash</key>
 			<data>
-			vdhOzID3+yR/nEhckaTZeY/oP+o=
+			vK8a1Y+hzAHEG2D4BAPXdcjf/d0=
 			</data>
 			<key>requirement</key>
-			<string>cdhash H"bdd84ecc80f7fb247f9c485c91a4d9798fe83fea"</string>
+			<string>cdhash H"bcaf1ad58fa1cc01c41b60f80403d775c8dffddd"</string>
 		</dict>
-		<key>PlugIns/libkeepassxc-autotype-cocoa.so</key>
+		<key>PlugIns/networkinformation/libqapplenetworkinformation.dylib</key>
 		<dict>
 			<key>cdhash</key>
 			<data>
-			WlG79H30CRWNVvohswg9eF3KhtA=
+			7434nWm+O5eY6UpGumnn45z4ByA=
 			</data>
 			<key>requirement</key>
-			<string>identifier "libkeepassxc-autotype-cocoa" and anchor apple generic and certificate 1[field.1.2.840.113635.100.6.2.6] /* exists */ and certificate leaf[field.1.2.840.113635.100.6.1.13] /* exists */ and certificate leaf[subject.OU] = "5KA3K776LM"</string>
+			<string>cdhash H"ef8df89d69be3b9798e94a46ba69e7e39cf80720"</string>
+		</dict>
+		<key>PlugIns/networkinformation/libqglib.dylib</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			lxB2zSe1TrQbYI5oL6hCh6vcrYw=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"971076cd27b54eb41b608e682fa84287abdcad8c"</string>
 		</dict>
 		<key>PlugIns/platforms/libqcocoa.dylib</key>
 		<dict>
 			<key>cdhash</key>
 			<data>
-			EtYshaY1ju8RIfmITz9i4XFTS44=
+			x1yueCBsXWf2BFolpU5IYRSAG2s=
 			</data>
 			<key>requirement</key>
-			<string>cdhash H"12d62c85a6358eef1121f9884f3f62e171534b8e"</string>
+			<string>cdhash H"c75cae78206c5d67f6045a25a54e486114801b6b"</string>
 		</dict>
 		<key>PlugIns/platforms/libqminimal.dylib</key>
 		<dict>
 			<key>cdhash</key>
 			<data>
-			ia1zicQszw7gZTduSJ1/h04tNSw=
+			YkHblF3zJ1KZy/vGqT1l8FQyYjw=
 			</data>
 			<key>requirement</key>
-			<string>cdhash H"89ad7389c42ccf0ee065376e489d7f874e2d352c"</string>
+			<string>cdhash H"6241db945df3275299cbfbc6a93d65f05432623c"</string>
 		</dict>
 		<key>PlugIns/platforms/libqoffscreen.dylib</key>
 		<dict>
 			<key>cdhash</key>
 			<data>
-			/WP4b0OWNu5Bpko7qsTAt/7nAdk=
+			iAokj5LiiU07tuQAsBiLHCRrOzE=
 			</data>
 			<key>requirement</key>
-			<string>cdhash H"fd63f86f439636ee41a64a3baac4c0b7fee701d9"</string>
+			<string>cdhash H"880a248f92e2894d3bb6e400b0188b1c246b3b31"</string>
 		</dict>
-		<key>PlugIns/platformthemes/libqxdgdesktopportal.dylib</key>
+		<key>PlugIns/qmllint/libqdslintplugin.dylib</key>
 		<dict>
 			<key>cdhash</key>
 			<data>
-			31jESkrYOdyUMGv2H6x8EsLPMOA=
+			mpjSWbBBiV7HwydX5SuPW0u38Ag=
 			</data>
 			<key>requirement</key>
-			<string>cdhash H"df58c44a4ad839dc94306bf61fac7c12c2cf30e0"</string>
+			<string>cdhash H"9a98d259b041895ec7c32757e52b8f5b4bb7f008"</string>
 		</dict>
-		<key>PlugIns/printsupport/libcocoaprintersupport.dylib</key>
+		<key>PlugIns/qmllint/libquicklintplugin.dylib</key>
 		<dict>
 			<key>cdhash</key>
 			<data>
-			E2JC50yBGjOZ4UKBJFB3HYHPMMk=
+			EzOlhKd0m7LRTJ6ujsgC7vNJkBc=
 			</data>
 			<key>requirement</key>
-			<string>cdhash H"136242e74c811a3399e142812450771d81cf30c9"</string>
+			<string>cdhash H"1333a584a7749bb2d14c9eae8ec802eef3499017"</string>
+		</dict>
+		<key>PlugIns/qmlls/libqmllsquickplugin.dylib</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			RA90LHmosbZa4IvjSiYLg/399Kw=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"440f742c79a8b1b65ae08be34a260b83fdfdf4ac"</string>
 		</dict>
 		<key>PlugIns/qmltooling/libqmldbg_debugger.dylib</key>
 		<dict>
 			<key>cdhash</key>
 			<data>
-			M5KBeXoCrP5WLriJjnWw5EF/NfE=
+			Cfrxx+tMfaTUksH+m3XA9W5Vyu8=
 			</data>
 			<key>requirement</key>
-			<string>cdhash H"339281797a02acfe562eb8898e75b0e4417f35f1"</string>
+			<string>cdhash H"09faf1c7eb4c7da4d492c1fe9b75c0f56e55caef"</string>
 		</dict>
 		<key>PlugIns/qmltooling/libqmldbg_inspector.dylib</key>
 		<dict>
 			<key>cdhash</key>
 			<data>
-			LYf3Medt2XATKXeQpBFbCN71gjE=
+			uR1zAH7ytKS9XDlhbWZ9DcLvlHU=
 			</data>
 			<key>requirement</key>
-			<string>cdhash H"2d87f731e76dd97013297790a4115b08def58231"</string>
+			<string>cdhash H"b91d73007ef2b4a4bd5c39616d667d0dc2ef9475"</string>
 		</dict>
 		<key>PlugIns/qmltooling/libqmldbg_local.dylib</key>
 		<dict>
 			<key>cdhash</key>
 			<data>
-			njpUsChHiEwH3Xe84QzzbOLoxQ4=
+			7qLIFLWc/x1SUY2/hN1VPeHNnhI=
 			</data>
 			<key>requirement</key>
-			<string>cdhash H"9e3a54b02847884c07dd77bce10cf36ce2e8c50e"</string>
+			<string>cdhash H"eea2c814b59cff1d52518dbf84dd553de1cd9e12"</string>
 		</dict>
 		<key>PlugIns/qmltooling/libqmldbg_messages.dylib</key>
 		<dict>
 			<key>cdhash</key>
 			<data>
-			Ot+A7Ga98cM1a3xe8GsnJIIqHxg=
+			8Cf4Uil8wnPUk7hwsXhC9nUgrqA=
 			</data>
 			<key>requirement</key>
-			<string>cdhash H"3adf80ec66bdf1c3356b7c5ef06b2724822a1f18"</string>
+			<string>cdhash H"f027f852297cc273d493b870b17842f67520aea0"</string>
 		</dict>
 		<key>PlugIns/qmltooling/libqmldbg_native.dylib</key>
 		<dict>
 			<key>cdhash</key>
 			<data>
-			423NMnAkHtIWZFTmVhRER+EicQM=
+			mWMIRpTds9ctAs0dP6ZgW4b3oVI=
 			</data>
 			<key>requirement</key>
-			<string>cdhash H"e36dcd3270241ed2166454e656144447e1227103"</string>
+			<string>cdhash H"9963084694ddb3d72d02cd1d3fa6605b86f7a152"</string>
 		</dict>
 		<key>PlugIns/qmltooling/libqmldbg_nativedebugger.dylib</key>
 		<dict>
 			<key>cdhash</key>
 			<data>
-			JFwQ8j7bEckvi324QcAbg3E+2ZE=
+			PW5X9HTFeGi31Xmibv/0CLglvv8=
 			</data>
 			<key>requirement</key>
-			<string>cdhash H"245c10f23edb11c92f8b7db841c01b83713ed991"</string>
+			<string>cdhash H"3d6e57f474c57868b7d579a26efff408b825beff"</string>
 		</dict>
 		<key>PlugIns/qmltooling/libqmldbg_preview.dylib</key>
 		<dict>
 			<key>cdhash</key>
 			<data>
-			KV1ZtOJ/AMbC14fOXX/Mj078tDI=
+			fajk9mYBxbYRCeWh2bCajdmcgsQ=
 			</data>
 			<key>requirement</key>
-			<string>cdhash H"295d59b4e27f00c6c2d787ce5d7fcc8f4efcb432"</string>
+			<string>cdhash H"7da8e4f66601c5b61109e5a1d9b09a8dd99c82c4"</string>
 		</dict>
 		<key>PlugIns/qmltooling/libqmldbg_profiler.dylib</key>
 		<dict>
 			<key>cdhash</key>
 			<data>
-			uW40vN/CG1VEne8Fphd4jHqeEco=
+			MfSiLruPzjt+qQaBwsTSpuoc8f8=
 			</data>
 			<key>requirement</key>
-			<string>cdhash H"b96e34bcdfc21b55449def05a617788c7a9e11ca"</string>
+			<string>cdhash H"31f4a22ebb8fce3b7ea90681c2c4d2a6ea1cf1ff"</string>
+		</dict>
+		<key>PlugIns/qmltooling/libqmldbg_quickeventreplay.dylib</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			dOYUk6ZhVu5LDOKwA9SrvoP5vVM=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"74e61493a66156ee4b0ce2b003d4abbe83f9bd53"</string>
 		</dict>
 		<key>PlugIns/qmltooling/libqmldbg_quickprofiler.dylib</key>
 		<dict>
 			<key>cdhash</key>
 			<data>
-			zIJlhDYjimur3G2Y9OSQ6fjGin0=
+			6Zd560Z0PXv/XznSkGfHz2gP5qc=
 			</data>
 			<key>requirement</key>
-			<string>cdhash H"cc82658436238a6babdc6d98f4e490e9f8c68a7d"</string>
+			<string>cdhash H"e99779eb46743d7bff5f39d29067c7cf680fe6a7"</string>
 		</dict>
 		<key>PlugIns/qmltooling/libqmldbg_server.dylib</key>
 		<dict>
 			<key>cdhash</key>
 			<data>
-			6VIG+jy5/xyVFBex5JAc+SPkAXg=
+			xrtKjjoNQ0hQ2EoWN2xvAPvnO2w=
 			</data>
 			<key>requirement</key>
-			<string>cdhash H"e95206fa3cb9ff1c951417b1e4901cf923e40178"</string>
+			<string>cdhash H"c6bb4a8e3a0d434850d84a16376c6f00fbe73b6c"</string>
 		</dict>
 		<key>PlugIns/qmltooling/libqmldbg_tcp.dylib</key>
 		<dict>
 			<key>cdhash</key>
 			<data>
-			dOkoH4vn90ZNXjCHDq8at5o4Vbg=
+			OBOWurtzH7g146x3XuvgKwNQUZ8=
 			</data>
 			<key>requirement</key>
-			<string>cdhash H"74e9281f8be7f7464d5e30870eaf1ab79a3855b8"</string>
+			<string>cdhash H"381396babb731fb835e3ac775eebe02b0350519f"</string>
 		</dict>
 		<key>PlugIns/sqldrivers/libqsqlite.dylib</key>
 		<dict>
 			<key>cdhash</key>
 			<data>
-			xsHobwzj0g1ZWY8GQKICYpC4BZI=
+			aadFZRm3yCNn69eQjACzqfcZXX0=
 			</data>
 			<key>requirement</key>
-			<string>cdhash H"c6c1e86f0ce3d20d59598f0640a2026290b80592"</string>
+			<string>cdhash H"69a7456519b7c82367ebd7908c00b3a9f7195d7d"</string>
 		</dict>
-		<key>PlugIns/sqldrivers/libqsqlmysql.dylib</key>
+		<key>PlugIns/sqldrivers/libqsqlodbc.dylib</key>
 		<dict>
 			<key>cdhash</key>
 			<data>
-			cFBFOWXOBbhWtk2xkou/UZzaAE0=
+			e3QoPMMCqBUwtSDCBCb8OJRBSP4=
 			</data>
 			<key>requirement</key>
-			<string>cdhash H"7050453965ce05b856b64db1928bbf519cda004d"</string>
+			<string>cdhash H"7b74283cc302a81530b520c20426fc38944148fe"</string>
 		</dict>
 		<key>PlugIns/sqldrivers/libqsqlpsql.dylib</key>
 		<dict>
 			<key>cdhash</key>
 			<data>
-			zBJxLkOueXnKvp3MUW3a83KLE70=
+			c9Iqy57fSUu98Ddg6mAD9/o93lY=
 			</data>
 			<key>requirement</key>
-			<string>cdhash H"cc12712e43ae7979cabe9dcc516ddaf3728b13bd"</string>
+			<string>cdhash H"73d22acb9edf494bbdf03760ea6003f7fa3dde56"</string>
 		</dict>
 		<key>PlugIns/styles/libqmacstyle.dylib</key>
 		<dict>
 			<key>cdhash</key>
 			<data>
-			sgn9Cf0uKOmUXLOqIlQM2YNaKws=
+			/jdl6GcQ4w4pBcaKKqzQrgJ/wIE=
 			</data>
 			<key>requirement</key>
-			<string>cdhash H"b209fd09fd2e28e9945cb3aa22540cd9835a2b0b"</string>
+			<string>cdhash H"fe3765e86710e30e2905c68a2aacd0ae027fc081"</string>
+		</dict>
+		<key>PlugIns/tls/libqcertonlybackend.dylib</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			PqdEQDiP1WOzghODIuqqtrYHGHA=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"3ea74440388fd563b382138322eaaab6b6071870"</string>
+		</dict>
+		<key>PlugIns/tls/libqopensslbackend.dylib</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			kOjuNUwPWcE/Y9hyWTJKkzM5gNY=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"90e8ee354c0f59c13f63d87259324a93333980d6"</string>
+		</dict>
+		<key>PlugIns/tls/libqsecuretransportbackend.dylib</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			XaSQXk7MjgHfuw7Gc7f8EHrwT0s=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"5da4905e4ecc8e01dfbb0ec673b7fc107af04f4b"</string>
 		</dict>
 		<key>Resources/Assets.car</key>
 		<dict>
@@ -521,21 +583,21 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			870CF2rsXAxYpH0gGRrnkqaIoyIwoEyuO3IfjMs6LLw=
+			/A1vnYsl5SZ3YzL0a6Un3wGk1vpaEFlt3ui0v+8cEgY=
 			</data>
 		</dict>
 		<key>Resources/docs/KeePassXC_KeyboardShortcuts.html</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			kF1eVbhg06tlXbD00p+fvdpSvRfDe2uPICSt41naOAE=
+			wdG4a5OvRbzPETP90V4Op0H8IxRzKHmFaf6dilEG9WI=
 			</data>
 		</dict>
 		<key>Resources/docs/KeePassXC_UserGuide.html</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			JAlpfRULL52e3HR221PTzO67BhNoVQco4UgGI7LEpz0=
+			Tbc11Z/Lq0NzcvgcOKDvuUhP47sLW/Gqq9mBNQLC8MM=
 			</data>
 		</dict>
 		<key>Resources/icons/application/256x256/apps/keepassxc.png</key>
@@ -556,14 +618,14 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			ssm2WyRrI3+cUp0PVYH/3CbdrmXyy/y6w+iC8EUiQPo=
+			d9tXuKHazFVNHGxdt7ZRIJqnXxDLSg/u1eUVE/vgZHg=
 			</data>
 		</dict>
 		<key>Resources/man/man1/keepassxc.1</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			kLozui5KjiKeS5slcf+Lgpbp39ZoPykeEgnA8xl64v0=
+			mmDIwipF0tta3+T9YJfLm0G/UPoF3Xy7TjXW9Ve5KqI=
 			</data>
 		</dict>
 		<key>Resources/qt.conf</key>
@@ -577,322 +639,336 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			iSSOD0ju/KMCRD4bpldaIFiOq6fo5U3pYsuKwYI4vGU=
+			Q5dEK859GxTtXUrEUfltk70IqC9+/15wJOrAMH8WHzM=
 			</data>
 		</dict>
 		<key>Resources/translations/keepassxc_be.qm</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			E+dALr17BvxFbtPFHnwcLFcLTk/kSuMgSh5KNJLu2o0=
+			2YzROrC/WvHURy+thZKRl6fLDDIlKWd49LBcls63OSI=
 			</data>
 		</dict>
 		<key>Resources/translations/keepassxc_bg.qm</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			ngtphKfd0yk0Q3IelgKxcnl3FwcYjaUxjvV89R+UUcE=
+			6Wj6HUDoH/Dv5WB8AasAMIYlJFRjqx/cB8Evo25Ert8=
 			</data>
 		</dict>
 		<key>Resources/translations/keepassxc_ca.qm</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			nWXeLhy3WZTjA6xWB0nI3eBoUCRbrsHXD9liwvyYrT8=
+			raG8RDbC1Xg4Is/RQH698wiMbhCnA+dFyooSXh2pFWs=
 			</data>
 		</dict>
 		<key>Resources/translations/keepassxc_cs.qm</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			8DHKg1tRlkMNplGE/dWwmWsxQ0F44fDbQQc+/+YK+R0=
+			rLVaVJJ3xoO47id15+5+cFis4Zmcl6e7FwU2vhKgAic=
 			</data>
 		</dict>
 		<key>Resources/translations/keepassxc_da.qm</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			c0GtydwGDAYn26T4OADooMY9cLv3m4i61QPQ6GyCVuw=
+			4uhy5XDA+D/ZxPIpXjRxMVtNK6PaTtreyKkRz3nrzXU=
 			</data>
 		</dict>
 		<key>Resources/translations/keepassxc_de.qm</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			10l8S1sa7AYFFPwubsJVJXkQutLyf2z6d2ra9SkSsPU=
+			Pri5MRVZQEdNpWQ50zFvs+N0e/TZ7eaTa4CHd5cx5SM=
 			</data>
 		</dict>
 		<key>Resources/translations/keepassxc_el.qm</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			MU+uLqjWHeFFi/930T7i3BHwO0h/pf495W0HwSyfKOE=
+			H8E5le+6x45hsaDsggiW4qKWovSf6PDIYqfnvHxElS4=
 			</data>
 		</dict>
 		<key>Resources/translations/keepassxc_en.qm</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			3sd2uTi96isdVYCANlyQXnGziedjvN8SWlOx3pFkdzg=
+			Q38id3m7vQkzMbwmxJY5IVlXFUVaH2X6G44XpiK/WbU=
 			</data>
 		</dict>
 		<key>Resources/translations/keepassxc_en_GB.qm</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			FnudDfsvMYI9PARFpksJD+LUicpYU5AChWBjkYXTJbg=
+			C0XUdQ5EOcr2HECIULf/1FS2WKpCYKl1vc6A/Rr8fMA=
 			</data>
 		</dict>
 		<key>Resources/translations/keepassxc_en_US.qm</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			3sd2uTi96isdVYCANlyQXnGziedjvN8SWlOx3pFkdzg=
+			Q38id3m7vQkzMbwmxJY5IVlXFUVaH2X6G44XpiK/WbU=
 			</data>
 		</dict>
 		<key>Resources/translations/keepassxc_es.qm</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			1B0VIOtSF7AefkREoBolEUD6BrS1JUEGb4lK3dnwS6s=
+			CA2jHljF1LTvB1F9Q6eKG4xGiWbgPnqWUCnSW/+kOV0=
 			</data>
 		</dict>
 		<key>Resources/translations/keepassxc_et.qm</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			B1b9QQIZJHrue3CFY9oyjE1NseJgf1rrbrSKJj9xGwQ=
+			r7YATwg3Y0tH2Q0KQKtL34TydHCHzPnJI0tYgzigK9o=
 			</data>
 		</dict>
 		<key>Resources/translations/keepassxc_fi.qm</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			EW/4SLlIehiruF44YfJtIW7eDrXvd8NSaznvjsKAIrU=
+			FkVR2kXktTV8rlXpX+1c9PjzE7Ds/SP07B07ktCBXcw=
 			</data>
 		</dict>
 		<key>Resources/translations/keepassxc_fil.qm</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			vxLPUixdTr71XVS+2g+w7k0/1K2pRU4bz1DxGszUPGE=
+			zYXKqDKT4AdgjahM2r6Ms+mTzHVksyYuESt2BIMvT+I=
 			</data>
 		</dict>
 		<key>Resources/translations/keepassxc_fr.qm</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			hZHE7Ah8auY0i5hoRTfxrV5EJbBccJwyomp5KvddQVU=
+			fCm/qA/uPI3HSpaTKpJJNfSuUtbISJf6y4vta/Uwbjw=
 			</data>
 		</dict>
 		<key>Resources/translations/keepassxc_fr_CA.qm</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			mxnCLqNZE5Vp+f4NZkSAODeKJNM/07dxank7BBxuA9A=
+			hfQKVRPH+Q1QOxREc5f57+jT2AGcttHw0TKN8kzupjc=
+			</data>
+		</dict>
+		<key>Resources/translations/keepassxc_gl.qm</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			lKQ2mVGIOEIGtjxD8jgcw/xo157lraCMMWeSWVPd03o=
 			</data>
 		</dict>
 		<key>Resources/translations/keepassxc_he.qm</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			Gotv06LGG8XW8cEGIHMZKX98BqCQH5c+YQshWJAC+YE=
+			2D9zL5H0Gey7u9sUXFIa68hUTtchvjUQ3CFPhfoU9Vg=
 			</data>
 		</dict>
 		<key>Resources/translations/keepassxc_hr.qm</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			e60+x4bvUmnCAvVXHC1pgJrM7ZEGdu6hBpqVfOrR+30=
+			OovaKel9XknUfdTIyVyyvIX1I6+6vd+y+2MYQwLy66U=
 			</data>
 		</dict>
 		<key>Resources/translations/keepassxc_hu.qm</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			/SADTdnt5oUmpvfxqG8NCsWcE9fOmU6awJemG+g3fJg=
+			NWrPeg+4BLfCnP+tWkcMV479bDQkUPKqEvZIpJXAVl0=
 			</data>
 		</dict>
 		<key>Resources/translations/keepassxc_id.qm</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			3dB1cwGGik9mKgtS+ACXFR+nGXxekBEAuoT1f+bMp/A=
+			sWjh5JeUr4rOfGQFctQGUGBYNbn+G2Ei3juIdMZFHdQ=
 			</data>
 		</dict>
 		<key>Resources/translations/keepassxc_it.qm</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			m1lkFi7snisiufNsB7ZcpInauLokfUh6knu0AfAW+P8=
+			xdsI+Z+W5+Hsn7t9yK/v9j79Loa6PohSNtKNmp6kyj0=
 			</data>
 		</dict>
 		<key>Resources/translations/keepassxc_ja.qm</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			Bxq8w5oZ/lA6LAXtVU7l9Hif/Qa2n7vl729Gc3nRBHA=
+			p3k0UL2pBavCGVQTRzq1u8jxtUY4AADjo2Fe3zZN4fI=
+			</data>
+		</dict>
+		<key>Resources/translations/keepassxc_kab.qm</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			T4DUr0BNxH5bSdX4ZTp7JSMoMXkRwcUV/atgw5erVVk=
 			</data>
 		</dict>
 		<key>Resources/translations/keepassxc_km.qm</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			510fw2PaFkXp3C35HvAbmhM3Yatf7jb1JlptSiRk1xk=
+			KLimf75TDXK7cZbn/+N2RVNUTT1welu0EKcz5Q6jjTY=
 			</data>
 		</dict>
 		<key>Resources/translations/keepassxc_ko.qm</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			i0yH7SHF05huOgkg6dAQ91m+0IuY6D+gWCTu1eNXXBg=
+			7BEfGGSRsDEo9Sa07m18+k6ujsdTOlVc0m26bjP55qA=
 			</data>
 		</dict>
 		<key>Resources/translations/keepassxc_lt.qm</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			eYaFUwjx8yy+reYwchxXzjSDL+lS3FV71TujZs/3RGI=
+			/35LhcSVb2S7duaxxFHbHYI0FudkSJD9nDq16MWsQ5E=
 			</data>
 		</dict>
 		<key>Resources/translations/keepassxc_my.qm</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			elzmx3eOh6Qg/ma988IQzXNoFTuD0WZbaEplbW48AcE=
+			h42dhARVbbY6XSo0iofakOmaIAQVazX9q1uHvaHOy78=
 			</data>
 		</dict>
 		<key>Resources/translations/keepassxc_nb.qm</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			P/o6ZVCddVl0KN0FMPyNASSwnIf5vM9S1bCC7iLcpac=
+			6MGcr5/6HtISIdIt0tGLnhQ+NBxGR26P2fXvZ7jXNMg=
 			</data>
 		</dict>
 		<key>Resources/translations/keepassxc_nl.qm</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			6e6Jy8QxvsEHWIDamWrmuNvgWV9uerpDwRAJCeRIvdw=
+			A999L9NHddSq6glX6zz/X3I+7eVTLghhZOcgBHoHKp4=
 			</data>
 		</dict>
 		<key>Resources/translations/keepassxc_pl.qm</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			XS9lTQrFds0+uC4ySIoSIFoUT1sPOJ8ScZ2HpvEx+2c=
+			+Yef0T/JutH9TEiklMNQg0XhBaOQUD1/BYlaDx8FYlo=
 			</data>
 		</dict>
 		<key>Resources/translations/keepassxc_pt_BR.qm</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			bZpGRL8+W2DswvesC0cu5MaSWh+zzchJx1yOHv2aEUs=
+			M+EBz6vPaqbYZcx1EUS3wdJeRIyC6ua9uDu9pcE9BYE=
 			</data>
 		</dict>
 		<key>Resources/translations/keepassxc_pt_PT.qm</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			9Rhd372w/gsn/YpC0JYG8DHZbx6khdOqVFMLWjqXAak=
+			WbdQG3V73deeQKEDVK20m17Tc3IWMvxfrxMXTxRufIg=
 			</data>
 		</dict>
 		<key>Resources/translations/keepassxc_ro.qm</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			iCxhIPPhRjuxlBtmLgx1/rjpU9NfT/GY/HU6QR6uowQ=
+			WGUq9yLNMCf8fdudEcFELm26aea2lgcnm4y89qzljsU=
 			</data>
 		</dict>
 		<key>Resources/translations/keepassxc_ru.qm</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			KFNDf+huVkE7ByJ1NMOofoH0BLpSAFn/dZHkK9G/VDc=
+			N8alTBcVKr8u1LmQtloV6YWHAIk1LpgIRh9jMvAsuEU=
 			</data>
 		</dict>
 		<key>Resources/translations/keepassxc_si.qm</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			bVJ2Pl7WwAgyW6I4WZcReQZTok1Emt3meb08R9AH7uE=
+			e3gN3TKZMg2Wuc59OMdFaTA0qDSAVbAXaP80OAFAUKY=
 			</data>
 		</dict>
 		<key>Resources/translations/keepassxc_sk.qm</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			R8w53Rl62/9CuyWiYy1plpDYPlsec4ZmwAJxXGIdi4g=
+			QrREW0p2jZr7hhJq114ICKrHJPqtogZ6isLkIgI/oPg=
 			</data>
 		</dict>
 		<key>Resources/translations/keepassxc_sl.qm</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			70LkCrVGTE7uYIqHC7rb41GpqYNtIBC4aDX0Zm24i2o=
+			hi9imdacNjIJX9l6gRTV1GegcAHdDKOVHr5yuz0Wwho=
 			</data>
 		</dict>
 		<key>Resources/translations/keepassxc_sq.qm</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			t/j2IoUYU+T4ySXn45QBoNrghd1hHjGODo9MHOZ/c/s=
+			ZEjJlDgq12HuThgX6pKwiDRFdKCchSvfOdNMGzmtl4I=
 			</data>
 		</dict>
 		<key>Resources/translations/keepassxc_sr.qm</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			uuHZmQTRi51Pta73uqX/E6LktueOtRggIzKu1MVxRRc=
+			VRkP9m9FKku9XsnXH6ZvB/Wp7305uGk3oFTA3xA9FIs=
 			</data>
 		</dict>
 		<key>Resources/translations/keepassxc_sv.qm</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			HW8xKhUTsHX0jtTVJBCoFqJlnf8PjV3GM46ykBtiTIA=
+			6nP41Zgo1NEtcB2Q4qe+5XwaNirVGMzzboTt3/c7HKE=
 			</data>
 		</dict>
 		<key>Resources/translations/keepassxc_th.qm</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			l/cVpTuqj1A4amOC9j3EdH5KrnNhQfHgU4ELre1OxDs=
+			rnCkIEbc1y6KZKKob0Rj5aqWyEpujJLsCQF2m1w7His=
 			</data>
 		</dict>
 		<key>Resources/translations/keepassxc_tr.qm</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			918qgLmYTkEOO44HtvoeOX03GnYeKVSZoRXHBBCHo8s=
+			ElyDtfHo0PWJGq2Z+IlD0q0neE3m/zH1T8BbIrlVeBU=
 			</data>
 		</dict>
 		<key>Resources/translations/keepassxc_uk.qm</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			id7pQjDamxLGli7HE0GEmITYqCSQ9quD/Kx3DNareDs=
+			w9q0hp0aibtfLVdxqbvw38lRYYZIXsYGaKqgPnaNzx8=
 			</data>
 		</dict>
 		<key>Resources/translations/keepassxc_vi.qm</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			ojb4zpjFEkQVruX8YqkV8VQhblyujB+AOTGE+A1k/8g=
+			TxN37zN21yuyq9TM1q2HaXG7bwwhpf36TDrCxiQQtOI=
 			</data>
 		</dict>
 		<key>Resources/translations/keepassxc_zh_CN.qm</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			bMo7gLTTXpAEJBGaa9z5Mi1CwkuRH8C16nITcWlx/Ww=
+			QzmIuvFI4cWwr8kg86F7STzQg1ENuRh/ISAe67rX/3E=
 			</data>
 		</dict>
 		<key>Resources/translations/keepassxc_zh_TW.qm</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			9ZepeT1MCufJAOhh6Pa7pyA6yMHCrDVbQaMyX3mawE0=
+			Sr5XIuQs7KmM/9IOHOuGtcEKv/e7dDrzPnQLHLg6/6w=
 			</data>
 		</dict>
 		<key>Resources/wordlists/eff_large.wordlist</key>

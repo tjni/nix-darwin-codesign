@@ -24,7 +24,7 @@
 #
 #   Contents/MacOS/KeePassXC.sig                  <- bare CSMAGIC_EMBEDDED_SIGNATURE
 #   Contents/MacOS/keepassxc-cli.sig
-#   Contents/PlugIns/libkeepassxc-autotype-cocoa.so.sig
+#   Contents/MacOS/keepassxc-proxy.sig
 #   Contents/_CodeSignature/CodeResources         <- bundle seal, verbatim
 #
 # Each `.sig` file is spliced into the Mach-O whose path matches

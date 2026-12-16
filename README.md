@@ -56,18 +56,22 @@ Reasons you probably want to fork:
 ```nix
 {
   inputs.nix-darwin-codesign.url = "github:tjni/nix-darwin-codesign";
-  inputs.nix-darwin-codesign.inputs.nixpkgs.follows = "nixpkgs";
 
-  outputs = { nixpkgs, nix-darwin-codesign, ... }: {
-    darwinConfigurations.myhost = darwin.lib.darwinSystem {
-      modules = [
-        { nixpkgs.overlays = [ nix-darwin-codesign.overlays.default ]; }
-        # ... rest of config
+  outputs = { nix-darwin-codesign, ... }: {
+    # In an aarch64-darwin module, keep the signed package on its own lock.
+    darwinModules.keepassxc = {
+      environment.systemPackages = [
+        nix-darwin-codesign.packages.aarch64-darwin.keepassxc
       ];
     };
   };
 }
 ```
+
+The signatures match one specific unsigned Nix store path. Use the
+package above to keep that path stable across updates to your main
+nixpkgs input. The overlay requires the same unsigned build as the
+one recorded in `signatures/keepassxc/manifest.json`.
 
 ### Classic Nix overlay
 
@@ -77,7 +81,8 @@ module that sets `nixpkgs.overlays`:
 ```nix
 {
   nixpkgs.overlays = [
-    (import (builtins.fetchTarball "https://github.com/tjni/nix-darwin-codesign/archive/main.tar.gz"))
+    (import (builtins.fetchTarball
+      "https://github.com/tjni/nix-darwin-codesign/archive/main.tar.gz") { }).overlays.default
   ];
 }
 ```
@@ -92,8 +97,9 @@ in
   nix-darwin-codesign.packages.keepassxc
 ```
 
-Either way, `pkgs.keepassxc` returns the signed variant on Darwin. On
-Linux it's identical to nixpkgs' stock build.
+The overlay replaces `pkgs.keepassxc` on Apple Silicon and leaves
+the stock Linux package unchanged. The classic entrypoint requires
+a nixpkgs revision that produces the same unsigned store path.
 
 ## Running a signing ceremony (per-package)
 
@@ -101,11 +107,23 @@ Each package has a `sign.sh` script that:
 1. Builds the unsigned derivation
 2. Decrypts the signer's p12 from sops-nix-deployed secrets
 3. Creates a temporary keychain + imports the cert
-4. Signs every Mach-O in the bundle with the expected entitlements
+4. Signs the app and its helpers, preserving the Qt plugins' ad hoc signatures
 5. Extracts signatures via `codesign-splice`
 6. Writes them under `signatures/<name>/`
 
-To re-sign after a nixpkgs bump, run `pkgs/<name>/sign.sh`.
+To refresh KeePassXC after a nixpkgs bump, run these commands from
+the repository root.
+
+```sh
+nix flake update nixpkgs
+nix develop -c bash pkgs/keepassxc/sign.sh
+out=$(nix build --no-link --print-out-paths .#keepassxc)
+codesign --verify --deep --strict "$out/Applications/KeePassXC.app"
+```
+
+Commit the lock file and generated signatures together. The script
+uses the existing Developer ID Application certificate. Apple issues
+replacement certificates through the developer account.
 
 To re-sign under a different Apple Developer team:
 - Edit [`signer.json`](signer.json) at the repo root (`teamId`,
@@ -131,6 +149,5 @@ See [`docs/proposal.md`](docs/proposal.md) for:
 
 ## License
 
-MIT (code). Signatures under `signatures/<name>/` are deterministic
-functions of upstream source + signer identity; the copyright on
-upstream source is upstream's.
+MIT (code). Signatures under `signatures/<name>/` include a signing
+timestamp. The upstream authors retain copyright on their source.
