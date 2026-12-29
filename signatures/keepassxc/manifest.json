@@ -1,7 +1,7 @@
 {
-  "unsigned_drv_output": "/nix/store/qcfa000wqblnl1pbsb2w910qr5rrl88m-keepassxc-2.8.0",
-  "unsigned_output_hash": "qcfa000wqblnl1pbsb2w910qr5rrl88m",
+  "unsigned_drv_output": "/nix/store/94s18rddm5d4h6wh1fpiclhr6mrm3sly-keepassxc-2.8.0",
+  "unsigned_output_hash": "94s18rddm5d4h6wh1fpiclhr6mrm3sly",
   "installed_path": "/Users/tni/Applications/Home Manager Apps/KeePassXC.app",
   "identity": "Developer ID Application: Theodore Ni (5KA3K776LM)",
-  "signed_at_utc": "2026-12-16T06:17:15Z"
+  "signed_at_utc": "2026-12-21T04:18:15Z"
 }

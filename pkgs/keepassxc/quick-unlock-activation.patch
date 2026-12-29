@@ -1,0 +1,35 @@
+--- a/src/gui/DatabaseOpenWidget.cpp
++++ b/src/gui/DatabaseOpenWidget.cpp
+@@ -182,10 +182,15 @@
+     auto type = event->type();
+ 
+     if (type == QEvent::Show || type == QEvent::WindowActivate) {
+-        if (isOnQuickUnlockScreen() && (m_db.isNull() || !canPerformQuickUnlock())) {
+-            resetQuickUnlock();
+-        }
+-        toggleQuickUnlockScreen();
++        // Returning from Touch ID can deliver WindowActivate while open()
++        // processes events. resetQuickUnlock() reloads the form and replaces
++        // the database being read, so defer to the active unlock operation.
++        if (!unlockingDatabase()) {
++            if (isOnQuickUnlockScreen() && (m_db.isNull() || !canPerformQuickUnlock())) {
++                resetQuickUnlock();
++            }
++            toggleQuickUnlockScreen();
++        }
+ 
+         if (type == QEvent::Show) {
+ #ifdef Q_OS_WIN
+@@ -344,8 +349,10 @@
+     }
+ 
+     QString error;
+-    m_db.reset(new Database());
+-    bool ok = m_db->open(m_filename, databaseKey, &error);
++    // Keep the pending database alive across nested event processing.
++    auto db = QSharedPointer<Database>::create();
++    const bool ok = db->open(m_filename, databaseKey, &error);
++    m_db = db;
+ 
+     if (ok) {
+         // Warn user about minor version mismatch to halt loading if necessary

@@ -121,6 +121,24 @@ out=$(nix build --no-link --print-out-paths .#keepassxc)
 codesign --verify --deep --strict "$out/Applications/KeePassXC.app"
 ```
 
+Before publishing, test Quick Unlock on a Touch ID Mac with an empty
+database. Use a separate configuration and avoid opening a personal vault.
+
+```sh
+testdir=$(mktemp -d)
+printf '[General]\nSingleInstance=false\n' > "$testdir/test.ini"
+"$out/bin/keepassxc-cli" db-create -p "$testdir/Touch ID Test.kdbx"
+TMPDIR="$testdir/" "$out/Applications/KeePassXC.app/Contents/MacOS/KeePassXC" \
+  --config "$testdir/test.ini" --localconfig "$testdir/local.ini" \
+  "$testdir/Touch ID Test.kdbx"
+```
+
+Enter the disposable password in the app once. Lock the database, click
+**Unlock Database** and use Touch ID. Verify that the empty database
+reopens and repeat the lock and unlock cycle. KeePassXC 2.8.0 can crash
+as the window regains focus after authentication. Keep
+`quick-unlock-activation.patch` until this test passes without it.
+
 Commit the lock file and generated signatures together. The script
 uses the existing Developer ID Application certificate. Apple issues
 replacement certificates through the developer account.

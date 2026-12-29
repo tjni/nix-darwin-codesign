@@ -24,6 +24,10 @@ let
   inherit (qt6) qtbase qtsvg qtdeclarative qttools;
 
   overrides = old: {
+    # KeePassXC 2.8.0 can crash when Touch ID returns focus during unlock.
+    # https://github.com/keepassxreboot/keepassxc/issues/14174
+    patches = (old.patches or [ ]) ++ [ ./quick-unlock-activation.patch ];
+
     # `preFixup = ""` suppresses upstream's explicit wrapQtApp call
     # that runs even when `dontWrapQtApps = true`.
     dontWrapQtApps = true;
